@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} Defaut title {% endblock title %}</title>
+    <link rel="stylesheet" href="{% static "styles.css" %}" />
+</head>
+<body>
+    <div id="wrapper">
+        
+            <div id="menu">
+                <a href="/add_user">Добавить</a>
+                <a href="/users" class="active">Пользователи</a>
+                <a href="/login">Авторизация</a>
+                <a href="/logout">Выйти</a>
+            </div>
+        
+        <div id="container">
+		    <div id="content">
+                {% block content %} content {% endblock content %}
+            </div>	
+		</div>
+        
+	</div>
+
+</body>
+</html>
